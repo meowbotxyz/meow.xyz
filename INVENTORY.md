@@ -11,7 +11,7 @@ Status: **partial — public-page inventory remains incomplete; authenticated Bi
 - [x] Capture public-page screenshots at 1440 and 390 in temporary reference storage.
 - [ ] Finish all-page inventory before expanding into unobserved dashboard pages.
 
-The user's signed-in zyo.lol tab is available for read-only visual inventory. Source login credentials, cookies, and hidden authentication payloads must not be copied. The Lovable target requires TanStack Start, React, and its existing build tooling; the requested standalone plain-JavaScript runtime cannot replace that target.
+The user's signed-in meow.xyz tab is available for read-only visual inventory. Source login credentials, cookies, and hidden authentication payloads must not be copied. The Lovable target requires TanStack Start, React, and its existing build tooling; the requested standalone plain-JavaScript runtime cannot replace that target.
 
 Public reference captures show dynamic, rotating profile examples; these are not stable single screenshots. Profile captures show the initial animated background, not a verified entered profile. The initial profile had horizontal overflow at smaller widths; this observation must not be confused with a desired Meow behavior.
 
