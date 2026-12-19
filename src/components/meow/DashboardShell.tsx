@@ -3,13 +3,14 @@ import { Fragment, useEffect, useRef, useState, type ReactNode } from "react";
 import { createPortal } from "react-dom";
 import {
   CalendarDays, Check, ChevronDown, ChevronRight, DollarSign, ExternalLink, Languages, LayoutGrid,
-  LogOut, PanelLeft, Pencil, Plus, Search, User, X,
+  LogOut, MessageSquare, PanelLeft, Pencil, Plus, Search, User, X,
 } from "lucide-react";
 import { MeowLogo } from "./Logo";
 import { ZyoIcon } from "./ZyoIcon";
 import { Checkout, type Plan } from "./Checkout";
 import { logout, useMeowProfile } from "@/lib/meow-session";
 import { readActiveDemoProfile, readDemoProfileLimit, readDemoProfiles, selectActiveDemoProfile } from "@/lib/meow-profiles";
+import { DISCORD_SERVER_INVITE } from "@/lib/meow-discord";
 import { cn } from "@/lib/utils";
 import { toast } from "sonner";
 
@@ -102,7 +103,7 @@ function Sidebar({ user, onClose, onBuy }: { user: string; onClose?: () => void;
     <div className="relative flex h-full flex-col gap-3 p-3">
       <div className="flex items-center justify-between px-2 py-1">
         <Link to="/overview" className="zyo-brand">
-          <MeowLogo size={26} /><span className="zyo-brand-word">zyo.<b>lol</b></span><span className="zyo-brand-holiday" aria-hidden="true">☃️ 🎄</span>
+          <MeowLogo size={26} /><span className="zyo-brand-word">meow.<b>xyz</b></span><span className="zyo-brand-holiday" aria-hidden="true">☃️ 🎄</span>
         </Link>
         {onClose && (
           <button onClick={onClose} aria-label="Đóng menu" className="rounded-md p-1 hover:bg-secondary">
@@ -163,11 +164,8 @@ function Sidebar({ user, onClose, onBuy }: { user: string; onClose?: () => void;
         <Link to="/image-host" className={cn(item, path === "/image-host" && "zyo-nav-item-active")}><ZyoIcon name="image" size={18} /> Image Host</Link>
       </nav>
 
-      <a href="https://zyhost.dev/?utm_source=zyo&utm_medium=panel" target="_blank" rel="noreferrer" className="zyo-partner zyhost-partner">
-        <img src="https://zyo.lol/template/img/zyhost.svg" alt="" width={24} height={24} /><span className="min-w-0 flex-1"><b className="block text-xs">Zyhost</b><small className="block truncate text-[10px] text-muted-foreground">Hosting cho bot và web</small></span><ExternalLink size={13} className="text-muted-foreground" />
-      </a>
-      <a href="https://discord.gg/wngQtH9DW" target="_blank" rel="noreferrer" className="zyo-partner">
-        <MeowLogo size={30} /><span className="min-w-0 flex-1"><b className="block truncate text-xs">meow.xyz | uoc down</b><small className="block truncate text-[10px] text-muted-foreground">2.6K online · 8.6K members</small></span><ChevronRight size={14} className="text-muted-foreground" />
+      <a href={DISCORD_SERVER_INVITE} target="_blank" rel="noreferrer" className="zyo-partner">
+        <span className="grid h-[30px] w-[30px] shrink-0 place-items-center rounded-full bg-secondary"><MessageSquare size={16} /></span><span className="min-w-0 flex-1"><b className="block truncate text-xs">Meow Community</b><small className="block truncate text-[10px] text-muted-foreground">Tham gia server Discord chính thức</small></span><ChevronRight size={14} className="text-muted-foreground" />
       </a>
       <div className="relative">
         <button onClick={() => setLanguageMenuOpen((open) => !open)} aria-expanded={languageMenuOpen} className="flex h-10 w-full items-center gap-2 rounded-[12px] border border-border bg-card px-3 text-left text-xs font-semibold hover:bg-secondary"><Languages size={15} className="text-muted-foreground"/><span className="flex-1">Tiếng Việt</span><ChevronDown size={14} className="text-muted-foreground"/></button>
