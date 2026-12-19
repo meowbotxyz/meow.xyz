@@ -11,10 +11,10 @@ import { Btn } from "@/components/meow/StatCard";
 export const Route = createFileRoute("/badge")({
   head: () => ({
     meta: [
-      { title: "Huy hiệu • zyo.lol" },
-      { name: "description", content: "Xem và bật các huy hiệu hiển thị trên hồ sơ zyo.lol." },
-      { property: "og:title", content: "Huy hiệu • zyo.lol" },
-      { property: "og:description", content: "Xem và bật các huy hiệu hiển thị trên hồ sơ zyo.lol." },
+      { title: "Huy hiệu • meow.xyz" },
+      { name: "description", content: "Xem và bật các huy hiệu hiển thị trên hồ sơ meow.xyz." },
+      { property: "og:title", content: "Huy hiệu • meow.xyz" },
+      { property: "og:description", content: "Xem và bật các huy hiệu hiển thị trên hồ sơ meow.xyz." },
       { property: "og:type", content: "website" },
       { name: "twitter:card", content: "summary" },
     ],
@@ -37,12 +37,12 @@ const groups: BadgeGroup[] = [
   {
     id: "rewards", title: "Nhận thưởng", total: 8, items: [
       { name: "Bug Hunter", note: "Dành cho người phát hiện và báo lỗi.", icon: "🐛", action: "Báo lỗi" },
-      { name: "Booster", note: "Dành cho người đồng hành cùng cộng đồng zyo.lol.", icon: "🚀", action: "Discord" },
+      { name: "Booster", note: "Dành cho người đồng hành cùng cộng đồng meow.xyz.", icon: "🚀", action: "Discord" },
       { name: "Link Sharer", note: "Chia sẻ tên miền tùy chỉnh của bạn.", icon: "🔗", action: "Domains" },
       { name: "Gift", note: "Tặng hoặc nhận một món quà.", icon: "🎁", action: "Bảng giá" },
-      { name: "Guild Tag", note: "Dùng thẻ zyo.lol trong cộng đồng Discord.", icon: "🛡️", action: "Nhận" },
-      { name: "Anniversary", note: "Đồng hành cùng zyo.lol trên một năm.", icon: "🎊", action: "Nhận" },
-      { name: "Gem", note: "Được đội ngũ zyo.lol lựa chọn.", icon: "💎" },
+      { name: "Guild Tag", note: "Dùng thẻ meow.xyz trong cộng đồng Discord.", icon: "🛡️", action: "Nhận" },
+      { name: "Anniversary", note: "Đồng hành cùng meow.xyz trên một năm.", icon: "🎊", action: "Nhận" },
+      { name: "Gem", note: "Được đội ngũ meow.xyz lựa chọn.", icon: "💎" },
       { name: "Spotlight", note: "Dành cho những hồ sơ nổi bật nhất.", icon: "🌟" },
     ],
   },
@@ -61,19 +61,19 @@ const groups: BadgeGroup[] = [
       { name: "Christmas Tree", note: "Nhận miễn phí đến hết 31/12.", icon: "🎄", action: "Nhận" },
       { name: "Gingerbread", note: "Tặng quà cho bạn bè trước 31/12.", icon: "🍪", action: "Bảng giá" },
       { name: "Sleigh", note: "Mở khi mua món đồ trong shop trước 31/12.", icon: "🛷", action: "Bảng giá" },
-      { name: "Birthday Cake", note: "Huy hiệu sinh nhật zyo.lol tháng 12.", icon: "🎂" },
-      { name: "Balloon", note: "Huy hiệu sinh nhật zyo.lol tháng 12.", icon: "🎈" },
+      { name: "Birthday Cake", note: "Huy hiệu sinh nhật meow.xyz tháng 12.", icon: "🎂" },
+      { name: "Balloon", note: "Huy hiệu sinh nhật meow.xyz tháng 12.", icon: "🎈" },
       { name: "Crown", note: "Dành cho thành viên đồng hành đặc biệt.", icon: "👑" },
-      { name: "Party Popper", note: "Mở trong sự kiện sinh nhật zyo.lol.", icon: "🎉" },
+      { name: "Party Popper", note: "Mở trong sự kiện sinh nhật meow.xyz.", icon: "🎉" },
     ],
   },
   {
     id: "team", title: "Đội ngũ & kỷ niệm", total: 5, items: [
       { name: "OG", note: "Dành cho những người dùng đầu tiên.", icon: "⚡" },
-      { name: "Donator", note: "Ủng hộ zyo.lol, huy hiệu đổi theo mức.", icon: "💰", action: "Ủng hộ" },
+      { name: "Donator", note: "Ủng hộ meow.xyz, huy hiệu đổi theo mức.", icon: "💰", action: "Ủng hộ" },
       { name: "Developer", note: "Người xây dựng website và bot.", icon: "💻" },
-      { name: "Staff", note: "Dành cho đội ngũ vận hành zyo.lol.", icon: "🛠️" },
-      { name: "Support", note: "Dành cho đội ngũ hỗ trợ zyo.lol.", icon: "🎧" },
+      { name: "Staff", note: "Dành cho đội ngũ vận hành meow.xyz.", icon: "🛠️" },
+      { name: "Support", note: "Dành cho đội ngũ hỗ trợ meow.xyz.", icon: "🎧" },
     ],
   },
 ];
@@ -161,7 +161,7 @@ function Badges({ user }: { user: string }) {
         <section>
           <div className="flex items-center justify-between gap-3">
             <h3 className="text-xs font-medium uppercase tracking-wide text-muted-foreground">Huy hiệu tùy chỉnh</h3>
-            <button onClick={() => setSelected({ name: "Huy hiệu tùy chỉnh", note: "Tạo một huy hiệu riêng cho hồ sơ zyo.lol của bạn.", icon: "✨", action: "Mua lượt huy hiệu tùy chỉnh (5€)" })} className="rounded-[9px] border border-input bg-secondary px-3 py-2 text-xs font-semibold hover:bg-secondary-hover">Mua lượt huy hiệu tùy chỉnh (5€)</button>
+            <button onClick={() => setSelected({ name: "Huy hiệu tùy chỉnh", note: "Tạo một huy hiệu riêng cho hồ sơ meow.xyz của bạn.", icon: "✨", action: "Mua lượt huy hiệu tùy chỉnh (5€)" })} className="rounded-[9px] border border-input bg-secondary px-3 py-2 text-xs font-semibold hover:bg-secondary-hover">Mua lượt huy hiệu tùy chỉnh (5€)</button>
           </div>
           <p className="mt-3 rounded-[14px] border border-dashed border-input px-4 py-4 text-center text-sm text-muted-foreground">Chưa có huy hiệu tùy chỉnh.</p>
         </section>

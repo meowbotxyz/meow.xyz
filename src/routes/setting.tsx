@@ -12,9 +12,9 @@ import { saveProfile, useMeowProfile } from "@/lib/meow-session";
 export const Route = createFileRoute("/setting")({
   head: () => ({
     meta: [
-      { title: "Cài đặt — zyo.lol" },
+      { title: "Cài đặt — meow.xyz" },
       { name: "description", content: "Quản lý hồ sơ tài khoản, tên miền, mật khẩu và các phiên đăng nhập." },
-      { property: "og:title", content: "Cài đặt — zyo.lol" },
+      { property: "og:title", content: "Cài đặt — meow.xyz" },
       { property: "og:description", content: "Quản lý hồ sơ tài khoản, tên miền, mật khẩu và các phiên đăng nhập." },
       { property: "og:type", content: "website" },
       { name: "twitter:card", content: "summary" },
@@ -78,7 +78,7 @@ function Settings({ user }: { user: string }) {
     try { await navigator.clipboard.writeText(value); toast.success("Đã sao chép URL"); } catch { toast.error("Không sao chép được URL"); }
   };
 
-  const domains = ["zyo.lol", "profile.zyo.lol", "bio.zyo.lol", "card.zyo.lol", "hello.zyo.lol", "page.zyo.lol", "m.zyo.lol"];
+  const domains = ["meow.xyz", "profile.meow.xyz", "bio.meow.xyz", "card.meow.xyz", "hello.meow.xyz", "page.meow.xyz", "m.meow.xyz"];
   const urls = domains.map((domain, index) => index === 1 ? `https://${handle}.${domain}/` : `https://${domain}/${handle}`);
 
   return (
@@ -115,14 +115,14 @@ function Settings({ user }: { user: string }) {
             <SectionTitle icon={<User size={19} />} title="Thông tin tài khoản" />
             <div className="mt-5 space-y-2.5">
               <SettingRow icon={<Star size={19} />} label="Premium" value="Không hoạt động" />
-              <SettingRow icon={<CalendarDays size={19} />} label="Tham gia từ" value="Bản demo zyo.lol" />
+              <SettingRow icon={<CalendarDays size={19} />} label="Tham gia từ" value="Bản demo meow.xyz" />
               <Link to="/u/$username" params={{ username: handle }} className="flex h-9 w-full items-center justify-center gap-2 rounded-[10px] border border-input bg-secondary text-[13px] font-medium hover:bg-secondary-hover"><Eye size={15} />Xem hồ sơ công khai</Link>
             </div>
           </Card>
           <Card>
             <SectionTitle icon={<Settings2 size={19} />} title="Thao tác nhanh" />
             <div className="mt-5 space-y-3">
-              <button className="flex w-full items-center gap-3 text-left" onClick={() => openInfo("Đổi mật khẩu", "Đăng nhập zyo.lol hiện là bản demo, nên không có mật khẩu tài khoản thật để thay đổi.")}>
+              <button className="flex w-full items-center gap-3 text-left" onClick={() => openInfo("Đổi mật khẩu", "Đăng nhập meow.xyz hiện là bản demo, nên không có mật khẩu tài khoản thật để thay đổi.")}>
                 <span className="grid size-11 shrink-0 place-items-center rounded-[11px] bg-bar/70 text-brand-soft"><KeyRound size={19} /></span>
                 <span><span className="block text-sm font-semibold">Đổi mật khẩu</span><span className="mt-0.5 block text-[13px] text-muted-foreground">Cập nhật mật khẩu tài khoản</span></span>
               </button>

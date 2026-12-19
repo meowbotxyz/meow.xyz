@@ -17,10 +17,10 @@ import { readCustomize, saveCustomize } from "@/lib/meow-customize";
 export const Route = createFileRoute("/overview")({
   head: () => ({
     meta: [
-      { title: "Tổng quan • zyo.lol" },
-      { name: "description", content: "Tổng quan hồ sơ zyo.lol, lượt xem, lượt thích và kết nối." },
-      { property: "og:title", content: "Tổng quan • zyo.lol" },
-      { property: "og:description", content: "Tổng quan hồ sơ zyo.lol, lượt xem, lượt thích và kết nối." },
+      { title: "Tổng quan • meow.xyz" },
+      { name: "description", content: "Tổng quan hồ sơ meow.xyz, lượt xem, lượt thích và kết nối." },
+      { property: "og:title", content: "Tổng quan • meow.xyz" },
+      { property: "og:description", content: "Tổng quan hồ sơ meow.xyz, lượt xem, lượt thích và kết nối." },
       { property: "og:type", content: "website" },
       { name: "twitter:card", content: "summary" },
     ],
@@ -179,7 +179,7 @@ function Overview({ user }: { user: string }) {
     ctx.fillStyle = qrFgColor;
     if (qrLayout === "Gọn") {
       ctx.textAlign = "left"; ctx.textBaseline = "top";
-      ctx.font = "700 26px system-ui, sans-serif"; ctx.fillText("zyo.lol", 62, 76);
+      ctx.font = "700 26px system-ui, sans-serif"; ctx.fillText("meow.xyz", 62, 76);
       ctx.font = "600 19px system-ui, sans-serif"; ctx.fillText("TÊN NGƯỜI DÙNG", 62, 158);
       ctx.font = "800 38px system-ui, sans-serif"; ctx.fillText(`@${handle}`, 62, 193);
       ctx.font = "600 19px system-ui, sans-serif"; ctx.fillText("ID NGƯỜI DÙNG", 62, 278);
@@ -187,7 +187,7 @@ function Overview({ user }: { user: string }) {
       ctx.drawImage(qr, 560, 100, 270, 270);
     } else {
       ctx.textAlign = "center"; ctx.textBaseline = "top";
-      ctx.font = "700 30px system-ui, sans-serif"; ctx.fillText("zyo.lol", output.width / 2, 65);
+      ctx.font = "700 30px system-ui, sans-serif"; ctx.fillText("meow.xyz", output.width / 2, 65);
       ctx.font = "800 34px system-ui, sans-serif"; ctx.fillText(name, output.width / 2, 126);
       ctx.font = "600 22px system-ui, sans-serif"; ctx.fillText(`@${handle}`, output.width / 2, 178);
       const qrSize = qrLayout === "Cao" ? 390 : 430;
@@ -216,7 +216,7 @@ function Overview({ user }: { user: string }) {
           <span className="grid size-14 shrink-0 place-items-center overflow-hidden rounded-full bg-bar text-2xl font-semibold text-brand-soft">{customize.avatar ? <img src={customize.avatar} alt="Ảnh đại diện" className="h-full w-full object-cover" /> : (name[0] ?? "M").toUpperCase()}</span>
           <div className="min-w-0">
             <h2 className="truncate text-[26px] font-semibold leading-none">{name}</h2>
-            <p className="mt-1.5 truncate text-sm text-muted-foreground">zyo.lol/{handle}</p>
+            <p className="mt-1.5 truncate text-sm text-muted-foreground">meow.xyz/{handle}</p>
           </div>
         </div>
         <Link to="/u/$username" params={{ username: handle }} className="public-cta" aria-label="Mở trang của tôi"><ExternalLink size={15} /> <span className="hidden sm:inline">Mở trang của tôi</span></Link>
@@ -238,7 +238,7 @@ function Overview({ user }: { user: string }) {
         <div className="flex min-w-0 flex-col gap-4">
           <div className="grid gap-3 2xl:grid-cols-[minmax(0,440px)_minmax(0,1fr)]">
             <div className="rounded-[14px] bg-[#ededed] p-5 text-[#0a0a0a]">
-              <div className="flex items-center gap-2 text-sm font-semibold"><MeowLogo size={18} /> zyo.lol</div>
+              <div className="flex items-center gap-2 text-sm font-semibold"><MeowLogo size={18} /> meow.xyz</div>
               <div className="mt-5 flex items-start justify-between gap-4">
                 <div className="min-w-0">
                   <p className="text-[11px] font-semibold uppercase tracking-wider text-[#555]">Tên người dùng</p>
@@ -344,7 +344,7 @@ function Overview({ user }: { user: string }) {
           <div className="flex min-h-[400px] items-center justify-center rounded-[17px] bg-[#09090a] p-4 sm:min-h-[570px]">
             <div className={`flex w-full items-center justify-center gap-3 rounded-[13px] p-3 ${qrLayout === "Gọn" ? "flex-row" : "flex-col"}`} style={{ backgroundColor: qrBgColor, color: qrFgColor }}>
               <div className={`min-w-0 ${qrLayout === "Gọn" ? "flex-1" : "text-center"}`}>
-                <div className="flex items-center gap-1.5 text-xs font-bold"><MeowLogo size={14} /> zyo.lol</div>
+                <div className="flex items-center gap-1.5 text-xs font-bold"><MeowLogo size={14} /> meow.xyz</div>
                 <p className="mt-3 text-[8px] font-semibold tracking-wide opacity-60">TÊN NGƯỜI DÙNG</p>
                 <p className="truncate text-sm font-extrabold">@{handle}</p>
                 {qrLayout !== "Gọn" && <p className="mt-2 text-[9px] font-semibold tracking-wide opacity-60">ID · #000000</p>}

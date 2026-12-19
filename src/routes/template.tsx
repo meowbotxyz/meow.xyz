@@ -11,8 +11,8 @@ import { readCustomize, saveCustomize, type CustomizeState } from "@/lib/meow-cu
 
 export const Route = createFileRoute("/template")({
   head: () => ({ meta: [
-    { title: "Template • zyo.lol" }, { name: "description", content: "Browse, preview, save, and apply profile templates." },
-    { property: "og:title", content: "Templates • zyo.lol" }, { property: "og:description", content: "Find a profile style that feels like you." },
+    { title: "Template • meow.xyz" }, { name: "description", content: "Browse, preview, save, and apply profile templates." },
+    { property: "og:title", content: "Templates • meow.xyz" }, { property: "og:description", content: "Find a profile style that feels like you." },
     { property: "og:type", content: "website" }, { name: "twitter:card", content: "summary" },
   ] }),
   component: () => <RequireUser>{(u) => <TemplatePage user={u} />}</RequireUser>,
@@ -27,7 +27,7 @@ const officialTemplates: TemplateItem[] = [
   { id: 295, name: "zzz", by: "@r9g4", tag: "dark", uses: 1110, stars: 171, official: false, mine: false, image: "https://r2.zyo.lol/templatePreview_3ceb43802841.png", theme: "blue" },
   { id: 572, name: "nayxi", by: "@nxi", tag: "pink", uses: 1418, stars: 295, official: false, mine: false, image: "https://r2.zyo.lol/templatePreview_3e1af531c14d.webp", theme: "pink" },
   { id: 166, name: "chilin - slowed music - basic style", by: "@2", tag: "basic · 2025 · modern · chill", uses: 1248, stars: 168, official: false, mine: false, image: "https://r2.zyo.lol/templatePreview_dd9612c95b19.png", theme: "chill" },
-  { id: 69, name: "chillax", by: "@wie", tag: "chill", uses: 3995, stars: 300, official: false, mine: false, image: "https://r2.zyo.lol/templatePreview_27941ecf9be8.PNG", theme: "ocean" },
+  { id: 69, name: "chillax", by: "@wie", tag: "chill", uses: 3995, stars: 300, official: false, mine: false, image: "https://r2.meow.xyz/templatePreview_27941ecf9be8.PNG", theme: "ocean" },
   { id: 225, name: "nexo", by: "@nexo", tag: "chill", uses: 3009, stars: 284, official: false, mine: false, image: "https://r2.zyo.lol/templatePreview_ecb193810184.png", theme: "violet" },
   { id: 3054, name: "Pink Rays", by: "@wowie", tag: "pink · rays · soft", uses: 55, stars: 4, official: true, mine: false, image: "https://r2.zyo.lol/official_preview_pink-rays_38391430.webp", theme: "pink" },
   { id: 1428, name: "meozzz", by: "@swgmew", tag: "sau", uses: 150, stars: 53, official: false, mine: false, image: "https://r2.zyo.lol/templatePreview_710864406349.webp", theme: "dark" },

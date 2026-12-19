@@ -11,8 +11,8 @@ import { bioBackground } from "@/lib/meow-public";
 
 export const Route = createFileRoute("/couple")({
   head: () => ({ meta: [
-    { title: "Couple — zyo.lol" }, { name: "description", content: "Ghép đôi hồ sơ zyo.lol với người ấy." },
-    { property: "og:title", content: "Couple — zyo.lol" }, { property: "og:description", content: "Ghép đôi hồ sơ zyo.lol với người ấy." },
+    { title: "Couple — meow.xyz" }, { name: "description", content: "Ghép đôi hồ sơ meow.xyz với người ấy." },
+    { property: "og:title", content: "Couple — meow.xyz" }, { property: "og:description", content: "Ghép đôi hồ sơ meow.xyz với người ấy." },
     { property: "og:type", content: "website" }, { name: "twitter:card", content: "summary" },
   ] }),
   component: () => <RequireUser>{(u) => <Couple user={u} />}</RequireUser>,

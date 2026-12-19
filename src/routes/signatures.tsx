@@ -11,8 +11,8 @@ import { useMeowProfile } from "@/lib/meow-session";
 
 export const Route = createFileRoute("/signatures")({
   head: () => ({ meta: [
-    { title: "Chữ ký — zyo.lol" }, { name: "description", content: "Cho khách ký lên trang zyo.lol của bạn." },
-    { property: "og:title", content: "Chữ ký — zyo.lol" }, { property: "og:description", content: "Cho khách ký lên trang zyo.lol của bạn." },
+    { title: "Chữ ký — meow.xyz" }, { name: "description", content: "Cho khách ký lên trang meow.xyz của bạn." },
+    { property: "og:title", content: "Chữ ký — meow.xyz" }, { property: "og:description", content: "Cho khách ký lên trang meow.xyz của bạn." },
     { property: "og:type", content: "website" }, { name: "twitter:card", content: "summary" },
   ] }),
   component: () => <RequireUser>{(u) => <Signatures user={u} />}</RequireUser>,

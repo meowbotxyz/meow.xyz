@@ -12,9 +12,9 @@ import { canCreateProfile, readDemoProfileLimit, readDemoProfiles, saveDemoProfi
 export const Route = createFileRoute("/profiles")({
   head: () => ({
     meta: [
-      { title: "Hồ sơ • zyo.lol" },
+      { title: "Hồ sơ • meow.xyz" },
       { name: "description", content: "Tạo thêm hồ sơ, chọn hồ sơ cho điện thoại và máy tính." },
-      { property: "og:title", content: "Hồ sơ • zyo.lol" },
+      { property: "og:title", content: "Hồ sơ • meow.xyz" },
       { property: "og:description", content: "Tạo thêm hồ sơ, chọn hồ sơ cho điện thoại và máy tính." },
       { property: "og:type", content: "website" },
       { name: "twitter:card", content: "summary" },

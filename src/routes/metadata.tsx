@@ -24,7 +24,7 @@ function Metadata({ user }: { user: string }) {
   };
 
   const title = state.siteTitle.trim() || state.displayName.trim() || user;
-  const previewTitle = /\|\s*zyo\.lol$/i.test(title) ? title : `${title} | zyo.lol`;
+  const previewTitle = /\|\s*zyo\.lol$/i.test(title) ? title : `${title} | meow.xyz`;
   const description = state.bio.trim() || "Giữ những điều nhỏ bé làm mình hạnh phúc.";
   const image = state.embedImage.trim() || state.wallpaper || bioBackground;
   const compact = state.embed === "Compact";
@@ -38,7 +38,7 @@ function Metadata({ user }: { user: string }) {
         <Card>
           <h2 className="font-semibold">Tab trình duyệt</h2>
           <p className="mt-1 text-sm text-muted-foreground">Hồ sơ hiện thế nào trên tab trình duyệt.</p>
-          <label className="mt-5 block text-sm">Tiêu đề website<input className={field} value={state.siteTitle} onChange={(event) => update({ siteTitle: event.target.value })} placeholder={`${state.displayName || user} | zyo.lol`} /></label>
+          <label className="mt-5 block text-sm">Tiêu đề website<input className={field} value={state.siteTitle} onChange={(event) => update({ siteTitle: event.target.value })} placeholder={`${state.displayName || user} | meow.xyz`} /></label>
           <label className="mt-4 block text-sm">Favicon URL<input className={field} value={state.favicon} onChange={(event) => update({ favicon: event.target.value })} placeholder="https://.../favicon.png" /></label>
           <label className="mt-4 block text-sm">Hiệu ứng tiêu đề tab<select className={field} value={state.tabEffect} onChange={(event) => update({ tabEffect: event.target.value })}><option>Gõ chữ</option><option>Cuộn tiêu đề</option><option>Không hiệu ứng</option></select></label>
           <p className="mt-2 text-xs text-muted-foreground">Tiêu đề được gõ, xoá rồi lặp lại trên tab trình duyệt.</p>
@@ -68,10 +68,10 @@ function Metadata({ user }: { user: string }) {
           </div>}
           <div className={cn("flex min-h-[124px] items-center gap-4 p-4", compact && "min-h-[124px]")}>
             <div className="min-w-0 flex-1">
-              <div className="mb-2 flex items-center gap-2 text-xs text-muted-foreground"><span className="grid size-5 place-items-center overflow-hidden rounded bg-secondary">{state.favicon ? <img src={state.favicon} alt="" className="h-full w-full object-cover" /> : <ImageIcon size={12} />}</span><span>zyo.lol</span></div>
+              <div className="mb-2 flex items-center gap-2 text-xs text-muted-foreground"><span className="grid size-5 place-items-center overflow-hidden rounded bg-secondary">{state.favicon ? <img src={state.favicon} alt="" className="h-full w-full object-cover" /> : <ImageIcon size={12} />}</span><span>meow.xyz</span></div>
               <p className="truncate font-semibold text-foreground">{previewTitle}</p>
               <p className="mt-1 line-clamp-2 text-sm leading-5 text-muted-foreground">{description}</p>
-              <span className="mt-3 inline-flex items-center gap-1 text-[11px] text-muted-foreground"><ExternalLink size={11} /> zyo.lol/{state.displayName || user}</span>
+              <span className="mt-3 inline-flex items-center gap-1 text-[11px] text-muted-foreground"><ExternalLink size={11} /> meow.xyz/{state.displayName || user}</span>
             </div>
             {compact && <div className="size-[92px] shrink-0 overflow-hidden rounded-lg bg-gradient-to-br from-blue-950 via-slate-900 to-indigo-950"><img src={image} alt="Ảnh xem trước khi chia sẻ" className="h-full w-full object-cover" style={{ transform: imageTreatment, filter: state.embedSize === "Nền mờ" ? "blur(1px) brightness(.78)" : undefined }} onError={(event) => { event.currentTarget.style.opacity = "0"; }} /></div>}
           </div>

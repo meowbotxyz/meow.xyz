@@ -11,10 +11,10 @@ import { cn } from "@/lib/utils";
 export const Route = createFileRoute("/domains")({
   head: () => ({
     meta: [
-      { title: "Tên miền • zyo.lol" },
-      { name: "description", content: "Nhận và theo dõi tên miền riêng trỏ về hồ sơ zyo.lol của bạn." },
-      { property: "og:title", content: "Tên miền • zyo.lol" },
-      { property: "og:description", content: "Nhận và theo dõi tên miền riêng trỏ về hồ sơ zyo.lol của bạn." },
+      { title: "Tên miền • meow.xyz" },
+      { name: "description", content: "Nhận và theo dõi tên miền riêng trỏ về hồ sơ meow.xyz của bạn." },
+      { property: "og:title", content: "Tên miền • meow.xyz" },
+      { property: "og:description", content: "Nhận và theo dõi tên miền riêng trỏ về hồ sơ meow.xyz của bạn." },
       { property: "og:type", content: "website" },
       { name: "twitter:card", content: "summary" },
     ],
@@ -23,7 +23,7 @@ export const Route = createFileRoute("/domains")({
 });
 
 const community = [
-  { domain: "bio.zyo.example", owner: "zyo.lol", age: "43 ngày trước", likes: 44, newest: 3 },
+  { domain: "bio.zyo.example", owner: "meow.xyz", age: "43 ngày trước", likes: 44, newest: 3 },
   { domain: "hello.zyo.example", owner: "Community", age: "42 ngày trước", likes: 20, newest: 2 },
   { domain: "social.zyo.example", owner: "Community", age: "41 ngày trước", likes: 14, newest: 1 },
 ];
@@ -97,7 +97,7 @@ function Domains({ user }: { user: string }) {
         </Card>
       </div>
 
-      <MeowDialog open={dialog === "buy"} onOpenChange={(open) => !open && setDialog(null)} title="Mua tên miền" description="Nhập tên miền bạn muốn dùng cho hồ sơ zyo.lol.">
+      <MeowDialog open={dialog === "buy"} onOpenChange={(open) => !open && setDialog(null)} title="Mua tên miền" description="Nhập tên miền bạn muốn dùng cho hồ sơ meow.xyz.">
         <form onSubmit={(event) => { event.preventDefault(); checkDomain(); }}>
           <label htmlFor="domain-name" className="text-sm font-medium">Tên miền</label>
           <input id="domain-name" value={domainDraft} onChange={(event) => setDomainDraft(event.target.value)} placeholder="tenban.example" className="mt-2 h-11 w-full rounded-[10px] border border-input bg-background px-3.5 text-sm outline-none placeholder:text-muted-foreground focus:border-primary" />
@@ -105,7 +105,7 @@ function Domains({ user }: { user: string }) {
           <Btn primary type="submit" className="mt-5 w-full">Kiểm tra tên miền demo</Btn>
         </form>
       </MeowDialog>
-      <MeowDialog open={dialog === "unleash"} onOpenChange={(open) => !open && setDialog(null)} title="Unleash" description="Gói mở rộng dành cho hồ sơ zyo.lol.">
+      <MeowDialog open={dialog === "unleash"} onOpenChange={(open) => !open && setDialog(null)} title="Unleash" description="Gói mở rộng dành cho hồ sơ meow.xyz.">
         <div className="rounded-[12px] bg-secondary p-4 text-sm leading-6 text-muted-foreground">Quyền lợi tên miền trong ảnh mẫu được giữ để trình diễn giao diện. Bản demo chưa mở bán gói Unleash.</div><Btn primary className="mt-5 w-full" onClick={() => setDialog(null)}>Đóng</Btn>
       </MeowDialog>
       <MeowDialog open={preview !== null} onOpenChange={(open) => !open && setPreview(null)} title="Xem tên miền cộng đồng" description="Đây là địa chỉ .example dùng cho dữ liệu trình diễn, không dẫn tới website thật.">

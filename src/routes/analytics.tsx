@@ -8,10 +8,10 @@ import { RequireUser } from "@/components/meow/RequireUser";
 export const Route = createFileRoute("/analytics")({
   head: () => ({
     meta: [
-      { title: "Phân tích • zyo.lol" },
-      { name: "description", content: "Theo dõi lượt xem và lượt bấm link trên hồ sơ zyo.lol." },
-      { property: "og:title", content: "Phân tích • zyo.lol" },
-      { property: "og:description", content: "Theo dõi lượt xem và lượt bấm link trên hồ sơ zyo.lol." },
+      { title: "Phân tích • meow.xyz" },
+      { name: "description", content: "Theo dõi lượt xem và lượt bấm link trên hồ sơ meow.xyz." },
+      { property: "og:title", content: "Phân tích • meow.xyz" },
+      { property: "og:description", content: "Theo dõi lượt xem và lượt bấm link trên hồ sơ meow.xyz." },
       { property: "og:type", content: "website" },
       { name: "twitter:card", content: "summary" },
     ],

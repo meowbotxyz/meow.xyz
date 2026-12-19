@@ -29,10 +29,10 @@ import { cn } from "@/lib/utils";
 export const Route = createFileRoute("/u/$username")({
   head: ({ params }) => ({
     meta: [
-      { title: `${params.username} • zyo.lol` },
+      { title: `${params.username} • meow.xyz` },
       { name: "description", content: `Music, widgets, and everything ${params.username} wants to share.` },
-      { property: "og:title", content: `${params.username} • zyo.lol` },
-      { property: "og:description", content: `Explore ${params.username}'s page on zyo.lol.` },
+      { property: "og:title", content: `${params.username} • meow.xyz` },
+      { property: "og:description", content: `Explore ${params.username}'s page on meow.xyz.` },
       { property: "og:type", content: "profile" },
       { name: "twitter:card", content: "summary_large_image" },
     ],
@@ -191,7 +191,7 @@ function PublicBio() {
   useEffect(() => {
     if (!mine) return;
     const configured = custom.siteTitle.trim() || custom.displayName.trim() || username;
-    const title = /\|\s*zyo\.lol$/i.test(configured) ? configured : `${configured} | zyo.lol`;
+    const title = /\|\s*zyo\.lol$/i.test(configured) ? configured : `${configured} | meow.xyz`;
     document.title = title;
     if (!custom.titleEffect || custom.tabEffect === "Không hiệu ứng") return;
 
@@ -278,7 +278,7 @@ function PublicBio() {
     const url = `${window.location.origin}${publicProfilePath(username)}`;
     try {
       if (navigator.share) {
-        await navigator.share({ title: `${name} on zyo.lol`, url });
+        await navigator.share({ title: `${name} on meow.xyz`, url });
       } else {
         await navigator.clipboard.writeText(url);
         setCopied(true);
@@ -368,7 +368,7 @@ function PublicBio() {
           <button type="button" className="bio-icon-button" onClick={() => void share()} aria-label="Chia sẻ hồ sơ" title="Chia sẻ hồ sơ">
             {copied ? <Check size={18} className="text-success" /> : <Share2 size={18} />}
           </button>
-          <a href="https://zyo.lol/" target="_blank" rel="noreferrer" className="bio-icon-button bio-brand" aria-label="zyo.lol"><MeowLogo size={17} />zyo.lol</a>
+          <a href="https://meow.xyz/" target="_blank" rel="noreferrer" className="bio-icon-button bio-brand" aria-label="meow.xyz"><MeowLogo size={17} />meow.xyz</a>
         </div>
       </div>
 
@@ -406,7 +406,7 @@ function PublicBio() {
             </div>
             <div className="min-w-0 flex-1">
               <p className="flex items-center gap-1.5 truncate text-sm font-semibold">{name}<BadgeCheck size={13} className="bio-verified shrink-0" /></p>
-              <p className="mt-0.5 flex items-center gap-1 text-[11px] text-foreground/60"><Sparkles size={11} />zyo.lol member</p>
+              <p className="mt-0.5 flex items-center gap-1 text-[11px] text-foreground/60"><Sparkles size={11} />meow.xyz member</p>
               {badges.length > 0 && <div className="mt-1 flex flex-wrap gap-1">{badges.map((badge) => <span key={badge} className="bio-badge-chip"><Sparkles size={10} />{badge}</span>)}</div>}
             </div>
             <span className="bio-live shrink-0"><span />TRỰC TUYẾN</span>
@@ -467,7 +467,7 @@ function PublicBio() {
           </div>
           <div className="mt-3 flex items-center justify-between gap-3 border-t border-foreground/10 pt-2.5">
             <button type="button" className="flex items-center gap-1.5 text-[11px] text-foreground/60 transition-colors hover:text-foreground sm:hidden" onClick={() => fileInput.current?.click()}><Upload size={13} />Chọn nhạc</button>
-            <span className="hidden items-center gap-1.5 text-[11px] text-foreground/50 sm:flex"><Link2 size={12} />zyo.lol/{username}</span>
+            <span className="hidden items-center gap-1.5 text-[11px] text-foreground/50 sm:flex"><Link2 size={12} />meow.xyz/{username}</span>
             {custom.volumeControl && <div className="flex items-center gap-2">
               <button type="button" aria-label={muted ? "Bật âm thanh" : "Tắt âm thanh"} title={muted ? "Bật âm thanh" : "Tắt âm thanh"} className="bio-player-action" onClick={() => setMuted(!muted)} disabled={!source}>
                 {muted ? <VolumeX size={15} /> : <Volume2 size={15} />}
@@ -521,7 +521,7 @@ function PublicBio() {
         </div>}
       </div>
 
-      <p className="bio-footer-mark absolute inset-x-0 bottom-5 z-10 text-center text-[10px] font-medium uppercase tracking-[0.24em] text-foreground/45">A little corner of zyo.lol</p>
+      <p className="bio-footer-mark absolute inset-x-0 bottom-5 z-10 text-center text-[10px] font-medium uppercase tracking-[0.24em] text-foreground/45">A little corner of meow.xyz</p>
 
       {!entered && (
         <button type="button" onClick={enter} className={`bio-entry fixed inset-0 z-50 flex h-full w-full cursor-pointer flex-col items-center justify-center rounded-none border-0 px-6 text-center ${mine ? `meow-entry-${effectClass(custom.entryEffect)}` : ""}`} aria-label="Bấm để vào hồ sơ">
