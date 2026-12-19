@@ -166,8 +166,8 @@ function Sidebar({ user, onClose, onBuy }: { user: string; onClose?: () => void;
       <a href="https://zyhost.dev/?utm_source=zyo&utm_medium=panel" target="_blank" rel="noreferrer" className="zyo-partner zyhost-partner">
         <img src="https://zyo.lol/template/img/zyhost.svg" alt="" width={24} height={24} /><span className="min-w-0 flex-1"><b className="block text-xs">Zyhost</b><small className="block truncate text-[10px] text-muted-foreground">Hosting cho bot và web</small></span><ExternalLink size={13} className="text-muted-foreground" />
       </a>
-      <a href="https://discord.gg/VFm25PRykz" target="_blank" rel="noreferrer" className="zyo-partner">
-        <MeowLogo size={30} /><span className="min-w-0 flex-1"><b className="block truncate text-xs">zyo.lol | uoc down</b><small className="block truncate text-[10px] text-muted-foreground">2.6K online · 8.6K members</small></span><ChevronRight size={14} className="text-muted-foreground" />
+      <a href="https://discord.gg/wngQtH9DW" target="_blank" rel="noreferrer" className="zyo-partner">
+        <MeowLogo size={30} /><span className="min-w-0 flex-1"><b className="block truncate text-xs">meow.xyz | uoc down</b><small className="block truncate text-[10px] text-muted-foreground">2.6K online · 8.6K members</small></span><ChevronRight size={14} className="text-muted-foreground" />
       </a>
       <div className="relative">
         <button onClick={() => setLanguageMenuOpen((open) => !open)} aria-expanded={languageMenuOpen} className="flex h-10 w-full items-center gap-2 rounded-[12px] border border-border bg-card px-3 text-left text-xs font-semibold hover:bg-secondary"><Languages size={15} className="text-muted-foreground"/><span className="flex-1">Tiếng Việt</span><ChevronDown size={14} className="text-muted-foreground"/></button>
